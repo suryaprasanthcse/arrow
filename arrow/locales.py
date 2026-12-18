@@ -40,6 +40,8 @@ _TimeFrameElements = Union[
     str, Sequence[str], Mapping[str, str], Mapping[str, Sequence[str]]
 ]
 
+_CROATIAN_SERBIAN_DAYS = "{0} dana"
+
 _locale_map: Dict[str, Type["Locale"]] = {}
 
 
@@ -4903,7 +4905,7 @@ class CroatianLocale(Locale):
         "hour": "sat",
         "hours": {"double": "{0} sata", "higher": "{0} sati"},
         "day": "jedan dan",
-        "days": {"double": "{0} dana", "higher": "{0} dana"},
+        "days": {"double": _CROATIAN_SERBIAN_DAYS, "higher": _CROATIAN_SERBIAN_DAYS},
         "week": "tjedan",
         "weeks": {"double": "{0} tjedna", "higher": "{0} tjedana"},
         "month": "mjesec",
@@ -5494,7 +5496,7 @@ class SerbianLocale(Locale):
         "hour": "sat",
         "hours": {"double": "{0} sata", "higher": "{0} sati"},
         "day": "dan",
-        "days": {"double": "{0} dana", "higher": "{0} dana"},
+        "days": {"double": _CROATIAN_SERBIAN_DAYS, "higher": _CROATIAN_SERBIAN_DAYS},
         "week": "nedelju",
         "weeks": {"double": "{0} nedelje", "higher": "{0} nedelja"},
         "month": "mesec",
