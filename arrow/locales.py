@@ -41,6 +41,7 @@ _TimeFrameElements = Union[
 ]
 
 _locale_map: Dict[str, Type["Locale"]] = {}
+_RUSSIAN_BULGARIAN_HOURS = "{0} часа"
 
 
 def get_locale(name: str) -> "Locale":
@@ -1534,7 +1535,11 @@ class RussianLocale(SlavicBaseLocale):
             "plural": "{0} минут",
         },
         "hour": "час",
-        "hours": {"singular": "{0} час", "dual": "{0} часа", "plural": "{0} часов"},
+        "hours": {
+            "singular": "{0} час",
+            "dual": _RUSSIAN_BULGARIAN_HOURS,
+            "plural": "{0} часов",
+        },
         "day": "день",
         "days": {"singular": "{0} день", "dual": "{0} дня", "plural": "{0} дней"},
         "week": "неделю",
@@ -1688,7 +1693,11 @@ class BulgarianLocale(SlavicBaseLocale):
             "plural": "{0} минути",
         },
         "hour": "час",
-        "hours": {"singular": "{0} час", "dual": "{0} часа", "plural": "{0} часа"},
+        "hours": {
+            "singular": "{0} час",
+            "dual": _RUSSIAN_BULGARIAN_HOURS,
+            "plural": _RUSSIAN_BULGARIAN_HOURS,
+        },
         "day": "ден",
         "days": {"singular": "{0} ден", "dual": "{0} дни", "plural": "{0} дни"},
         "month": "месец",
