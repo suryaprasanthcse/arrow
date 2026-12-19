@@ -40,6 +40,8 @@ _TimeFrameElements = Union[
     str, Sequence[str], Mapping[str, str], Mapping[str, Sequence[str]]
 ]
 
+_CZECH_SECOND = "vteřina"
+
 _locale_map: Dict[str, Type["Locale"]] = {}
 
 
@@ -3196,9 +3198,9 @@ class CzechLocale(Locale):
 
     timeframes: ClassVar[Mapping[TimeFrameLiteral, Union[str, Mapping[str, str]]]] = {
         "now": "Teď",
-        "second": {"past": "vteřina", "future": "vteřina"},
+        "second": {"past": _CZECH_SECOND, "future": _CZECH_SECOND},
         "seconds": {
-            "zero": "vteřina",
+            "zero": _CZECH_SECOND,
             "past": "{0} sekundami",
             "future-singular": "{0} sekundy",
             "future-paucal": "{0} sekund",
