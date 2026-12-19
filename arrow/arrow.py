@@ -776,15 +776,15 @@ class Arrow:
         if interval < 1:
             raise ValueError("interval has to be a positive integer")
 
-        spanRange = iter(
+        span_range = iter(
             cls.span_range(frame, start, end, tz, bounds=bounds, exact=exact)
         )
         while True:
             try:
-                intvlStart, intvlEnd = next(spanRange)
+                intvlStart, intvlEnd = next(span_range)
                 for _ in range(interval - 1):
                     try:
-                        _, intvlEnd = next(spanRange)
+                        _, intvlEnd = next(span_range)
                     except StopIteration:
                         continue
                 yield intvlStart, intvlEnd
