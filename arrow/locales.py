@@ -40,6 +40,8 @@ _TimeFrameElements = Union[
     str, Sequence[str], Mapping[str, str], Mapping[str, Sequence[str]]
 ]
 
+_HINDI_MARATHI_NEPALI_FRIDAY_ABBREVIATION = "शुक्र"
+
 _locale_map: Dict[str, Type["Locale"]] = {}
 
 
@@ -3188,7 +3190,10 @@ class HindiLocale(Locale):
         "शनिवार",
         "रविवार",
     ]
-    day_abbreviations = ["", "सोम", "मंगल", "बुध", "गुरुवार", "शुक्र", "शनि", "रवि"]
+    day_abbreviations = [
+        "", "सोम", "मंगल", "बुध", "गुरुवार",
+        _HINDI_MARATHI_NEPALI_FRIDAY_ABBREVIATION, "शनि", "रवि",
+    ]
 
 
 class CzechLocale(Locale):
@@ -3712,7 +3717,10 @@ class MarathiLocale(Locale):
         "शनिवार",
         "रविवार",
     ]
-    day_abbreviations = ["", "सोम", "मंगळ", "बुध", "गुरु", "शुक्र", "शनि", "रवि"]
+    day_abbreviations = [
+        "", "सोम", "मंगळ", "बुध", "गुरु",
+        _HINDI_MARATHI_NEPALI_FRIDAY_ABBREVIATION, "शनि", "रवि",
+    ]
 
 
 class CatalanLocale(Locale):
@@ -4645,7 +4653,10 @@ class NepaliLocale(Locale):
         "आइतवार",
     ]
 
-    day_abbreviations = ["", "सोम", "मंगल", "बुध", "बिहि", "शुक्र", "शनि", "आइत"]
+    day_abbreviations = [
+        "", "सोम", "मंगल", "बुध", "बिहि",
+        _HINDI_MARATHI_NEPALI_FRIDAY_ABBREVIATION, "शनि", "आइत",
+    ]
 
 
 class EstonianLocale(Locale):
