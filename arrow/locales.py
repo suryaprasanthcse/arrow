@@ -40,6 +40,8 @@ _TimeFrameElements = Union[
     str, Sequence[str], Mapping[str, str], Mapping[str, Sequence[str]]
 ]
 
+_HINDI_MARATHI_NEPALI_FRIDAY = "शुक्रवार"
+
 _locale_map: Dict[str, Type["Locale"]] = {}
 
 
@@ -3184,7 +3186,7 @@ class HindiLocale(Locale):
         "मंगलवार",
         "बुधवार",
         "गुरुवार",
-        "शुक्रवार",
+        _HINDI_MARATHI_NEPALI_FRIDAY,
         "शनिवार",
         "रविवार",
     ]
@@ -3708,7 +3710,7 @@ class MarathiLocale(Locale):
         "मंगळवार",
         "बुधवार",
         "गुरुवार",
-        "शुक्रवार",
+        _HINDI_MARATHI_NEPALI_FRIDAY,
         "शनिवार",
         "रविवार",
     ]
@@ -4640,7 +4642,7 @@ class NepaliLocale(Locale):
         "मंगलवार",
         "बुधवार",
         "बिहिवार",
-        "शुक्रवार",
+        _HINDI_MARATHI_NEPALI_FRIDAY,
         "शनिवार",
         "आइतवार",
     ]
