@@ -42,6 +42,7 @@ _TimeFrameElements = Union[
 
 _CZECH_SLOVENIAN_YEARS = "{0} let"
 _POLISH_SLOVAK_SLOVENIAN_DAYS = "{0} dni"
+_POLISH_CZECH_SLOVAK_SECONDS = "{0} sekundy"
 _MACEDONIAN_LATIN_CROATIAN_SERBIAN_YEARS = "{0} godina"
 _MACEDONIAN_LATIN_SERBIAN_MONTHS = "{0} meseci"
 _RUSSIAN_MACEDONIAN_WEEKS = "{0} недели"
@@ -1452,7 +1453,7 @@ class PolishLocale(SlavicBaseLocale):
         "second": "sekundę",
         "seconds": {
             "singular": "{0} sekund",
-            "dual": "{0} sekundy",
+            "dual": _POLISH_CZECH_SLOVAK_SECONDS,
             "plural": "{0} sekund",
         },
         "minute": "minutę",
@@ -3233,7 +3234,7 @@ class CzechLocale(Locale):
         "seconds": {
             "zero": _CZECH_SECOND,
             "past": "{0} sekundami",
-            "future-singular": "{0} sekundy",
+            "future-singular": _POLISH_CZECH_SLOVAK_SECONDS,
             "future-paucal": "{0} sekund",
         },
         "minute": {"past": "minutou", "future": "minutu"},
@@ -3363,7 +3364,7 @@ class SlovakLocale(Locale):
         "seconds": {
             "zero": "{0} sekúnd",
             "past": "{0} sekundami",
-            "future-singular": "{0} sekundy",
+            "future-singular": _POLISH_CZECH_SLOVAK_SECONDS,
             "future-paucal": "{0} sekúnd",
         },
         "minute": {"past": "minútou", "future": "minútu"},
